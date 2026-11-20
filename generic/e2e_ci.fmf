@@ -63,6 +63,9 @@ discover:
       -  /Sanity/SAN
       -  /Sanity/TlsRevocationCheck
       -  /Sanity/omelasticsearch-ipv6
+      -  /Security/RHEL-290716-dynafile-path-traversal
+      -  /Security/RHEL-280514-replace-wrap-uint32-overflow
+      -  /Security/RHEL-304184-omclickhouse-sql-injection
 
 #disable flaky test for now
 
