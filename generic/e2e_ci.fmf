@@ -67,6 +67,14 @@ discover:
       -  /Security/RHEL-280514-replace-wrap-uint32-overflow
       -  /Security/RHEL-304184-omclickhouse-sql-injection
 
+  - name: Downstream_tests_librelp
+    how: fmf
+    url: https://gitlab.cee.redhat.com/special-projects/tests/librelp
+    ref: master
+    filter: tag:CI-Tier-1
+    test:
+      -  /Security/CVE-2026-132888-librelp-gnutls-certvalid-bypass
+
 #disable flaky test for now
 
 execute:
